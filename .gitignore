@@ -1,0 +1,35 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+# Electron 相关
+*.asar
+*.exe
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.AppImage
+
+# IDE 和编辑器
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 环境变量文件
+.env.local
+.env.*.local
